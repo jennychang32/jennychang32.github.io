@@ -7,7 +7,8 @@ classes: wide
 ---
 
 {% include base_path %}
-{% assign cv_url = site.baseurl | append: "/files/CV_academic_2026.pdf" %}
+{% capture cv_version %}{{ site.time | date: '%s' }}{% endcapture %}
+{% assign cv_url = site.baseurl | append: "/files/CV_academic_2026.pdf?v=" | append: cv_version %}
 
 <p class="cv-actions">
   <a class="btn btn--primary" href="{{ cv_url }}" target="_blank" rel="noopener">
