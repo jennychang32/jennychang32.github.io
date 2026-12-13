@@ -16,6 +16,8 @@ Outside of research, I enjoy playing volleyball, watching dramas, and traveling.
 
 News
 ------
+- **Dec. 2026** — Our R package, <a href="https://cran.r-project.org/web/packages/LaMPDGP/index.html" target="_blank" rel="noopener">LaMPDGP</a>, is now available on CRAN.
+
 - **Nov. 2026** — Our R package, <a href="https://cran.r-project.org/web/packages/deepICMGP/index.html" target="_blank" rel="noopener">deepICMGP</a>, is now available on CRAN.
 
 - **Nov. 2026** — I presented _Efficient Deep Gaussian Process Surrogates via Mini-Batch Latent MAP Estimation_ at the <a href="https://meetings.informs.org/wordpress/annual/" target="_blank">2026 INFORMS Annual Meeting</a> in San Francisco.
