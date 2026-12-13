@@ -16,6 +16,11 @@ We propose LaMP-DGP, a deep Gaussian process surrogate that combines latent maxi
   <a href="https://arxiv.org/pdf/2610.38038" target="_blank">
     <i class="fas fa-file-alt"></i>
   </a>
+  &nbsp;
+  <a href="https://cran.r-project.org/web/packages/LaMPDGP/index.html"
+     target="_blank" rel="noopener" aria-label="LaMPDGP on CRAN">
+    <i class="fab fa-r-project" aria-hidden="true"></i>
+  </a>
 </p>
 
 ## Publications
